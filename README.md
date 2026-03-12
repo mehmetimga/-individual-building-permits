@@ -4,7 +4,7 @@ An interactive R Shiny dashboard for exploring building permit data from the Cit
 
 ## Live App
 
-> **Deployed on Posit Connect Cloud:** *link will be added after deployment*
+> **Deployed on Posit Connect Cloud:** [https://019ce426-04ea-1b03-22a1-5977ff3bd7e8.share.connect.posit.cloud](https://019ce426-04ea-1b03-22a1-5977ff3bd7e8.share.connect.posit.cloud)
 
 ## Features
 
@@ -29,8 +29,8 @@ install.packages(c("shiny", "bslib", "bsicons", "dplyr", "readr", "ggplot2", "lu
 ### Clone the repository
 
 ```bash
-git clone <your-repo-url>
-cd individual-building-permits
+git clone git@github.com:mehmetimga/-individual-building-permits.git
+cd -individual-building-permits
 ```
 
 ### Run the app locally
